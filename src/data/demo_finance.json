@@ -1,0 +1,143 @@
+{
+  "company": "Бумажная линия · финансовое демо",
+  "accounts": [
+    {
+      "key": "sphere",
+      "name": "Бюро Сфера",
+      "feature": "export"
+    },
+    {
+      "key": "lighthouse",
+      "name": "Студия Маяк",
+      "feature": "editor"
+    },
+    {
+      "key": "form",
+      "name": "Артель Форма",
+      "feature": "export"
+    },
+    {
+      "key": "grid",
+      "name": "Дом Сетки",
+      "feature": "export"
+    },
+    {
+      "key": "archive",
+      "name": "Архив Луч",
+      "feature": "export"
+    }
+  ],
+  "policy": {
+    "version": "demo-1",
+    "currency": "RUB",
+    "min_margin_bps": 3000,
+    "offer_ttl_days": 7,
+    "cooldown_days": 14,
+    "repeat_grace_days": 3,
+    "repeat_window_days": 50,
+    "series_window_minutes": 45,
+    "track_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "products": [
+      {
+        "key": "desk",
+        "name": "Рабочее место",
+        "price_minor": "100000",
+        "variable_cost_minor": "40000",
+        "interval_months": 1
+      },
+      {
+        "key": "desk-plus",
+        "name": "Расширенное рабочее место",
+        "price_minor": "160000",
+        "variable_cost_minor": "72000",
+        "interval_months": 1
+      },
+      {
+        "key": "edition",
+        "name": "Пакет редакций",
+        "price_minor": "200000",
+        "variable_cost_minor": "140000",
+        "interval_months": 0,
+        "repeat_after_days": 30
+      },
+      {
+        "key": "table",
+        "name": "Выгрузка таблиц",
+        "price_minor": "50000",
+        "variable_cost_minor": "18000",
+        "interval_months": 0
+      }
+    ],
+    "rules": [
+      {
+        "key": "workspace-upgrade",
+        "track": "A",
+        "intent": "replace",
+        "product_ref": "desk-plus",
+        "base_product_ref": "desk",
+        "feature_refs": [
+          "export"
+        ],
+        "discount_bps": [
+          1000,
+          0
+        ],
+        "discount_periods": 3
+      },
+      {
+        "key": "edition-return",
+        "track": "B",
+        "intent": "repeat",
+        "product_ref": "edition",
+        "base_product_ref": "edition",
+        "feature_refs": [
+          "editor"
+        ],
+        "discount_bps": [
+          2000,
+          0
+        ]
+      },
+      {
+        "key": "table-first",
+        "track": "C",
+        "intent": "first",
+        "product_ref": "table",
+        "feature_refs": [
+          "export"
+        ],
+        "discount_bps": [
+          1000,
+          0
+        ]
+      },
+      {
+        "key": "desk-resume",
+        "track": "B",
+        "intent": "reactivate",
+        "product_ref": "desk",
+        "base_product_ref": "desk",
+        "feature_refs": [
+          "export"
+        ],
+        "discount_bps": [
+          1500,
+          0
+        ],
+        "discount_periods": 2
+      }
+    ],
+    "max_discount_bps": 3000,
+    "approval_above_bps": 800,
+    "approval_intents": [],
+    "selection_mode": "policy"
+  },
+  "release": {
+    "title": "Заголовки в таблицах",
+    "quote": "Экспорт сохраняет названия колонок в файле CSV."
+  }
+}

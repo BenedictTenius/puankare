@@ -1,0 +1,102 @@
+name: registr-workspace
+
+x-backend: &backend
+  image: registr-workspace-api:local
+  build:
+    context: .
+    dockerfile: infrastructure/backend.Dockerfile
+    target: base
+
+x-database: &database
+  POSTGRES_DB: registr
+  POSTGRES_USER: registr
+  POSTGRES_PASSWORD: ${REGISTR_DB_PASSWORD:?run make env}
+
+x-api-env: &api-env
+  REGISTR_PUBLIC_API_URL: ${REGISTR_PUBLIC_API_URL:-http://localhost:${REGISTR_API_PORT:-8410}}
+  REGISTR_OLLAMA_URL: ${REGISTR_OLLAMA_URL:-}
+  REGISTR_OLLAMA_MODEL: ${REGISTR_OLLAMA_MODEL:-}
+  DATABASE_URL: postgresql+psycopg://registr:${REGISTR_DB_PASSWORD}@db:5432/registr
+
+x-pg-health: &pg-health
+  test: ["CMD-SHELL", "pg_isready -U registr -d registr"]
+  interval: 3s
+  timeout: 3s
+  retries: 20
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment: *database
+    volumes: [registr-pg:/var/lib/postgresql/data]
+    healthcheck: *pg-health
+
+  initialize:
+    <<: *backend
+    environment:
+      <<: *api-env
+      REGISTR_DEMO_TOKEN: ${REGISTR_DEMO_TOKEN:?run make env}
+    command: ["sh", "-ec", "alembic upgrade head && python -m src.data.demo"]
+    depends_on:
+      db: {condition: service_healthy}
+
+  api:
+    <<: *backend
+    environment: *api-env
+    volumes: [integration-secrets:/var/lib/registr/secrets]
+    ports: ["127.0.0.1:${REGISTR_API_PORT:-8410}:8000"]
+    depends_on:
+      initialize: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=2).close()"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+
+  worker:
+    <<: *backend
+    environment: *api-env
+    volumes: [integration-secrets:/var/lib/registr/secrets]
+    command: ["python", "-m", "src.services.integrations.worker"]
+    restart: unless-stopped
+    depends_on:
+      initialize: {condition: service_completed_successfully}
+
+  web:
+    image: registr-workspace-web:local
+    build: ./src/web
+    environment:
+      REGISTR_API_URL: http://api:8000
+      REGISTR_DEMO_TOKEN: ${REGISTR_DEMO_TOKEN:?run make env}
+    ports: ["127.0.0.1:${REGISTR_WEB_PORT:-3410}:3000"]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/accounts').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      start_interval: 2s
+      start_period: 15s
+      timeout: 8s
+      retries: 4
+
+  test-db:
+    profiles: [test]
+    image: postgres:17-alpine
+    environment: *database
+    tmpfs: [/var/lib/postgresql/data]
+    healthcheck: *pg-health
+
+  tests:
+    profiles: [test]
+    build:
+      context: .
+      dockerfile: infrastructure/backend.Dockerfile
+      target: tests
+    environment:
+      DATABASE_URL: postgresql+psycopg://registr:${REGISTR_DB_PASSWORD}@test-db:5432/registr
+    depends_on:
+      test-db: {condition: service_healthy}
+
+volumes:
+  registr-pg:
+  integration-secrets:

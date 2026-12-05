@@ -11,3 +11,14 @@ wheels/
 
 
 .agents
+
+# Local configuration and tool output
+.env
+.env.*
+.pytest_cache/
+node_modules/
+.next/
+*.tsbuildinfo
+playwright-report/
+test-results/
+.ruff_cache/

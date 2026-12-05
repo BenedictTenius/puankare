@@ -1,7 +1,24 @@
 [project]
 name = "ykassa"
 version = "0.1.0"
-description = "Add your description here"
+description = "Рабочий кабинет платформы персональных коммерческих предложений"
 readme = "README.md"
-requires-python = ">=3.12"
-dependencies = []
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "alembic>=1.14,<2",
+    "babel>=2.16,<3",
+    "fastapi>=0.115,<1",
+    "psycopg[binary]>=3.2,<4",
+    "pydantic>=2.10,<3",
+    "sqlalchemy>=2.0,<2.1",
+    "svix>=1,<2",
+    "twilio>=9,<10",
+    "uvicorn>=0.34,<1",
+]
+
+[dependency-groups]
+dev = ["httpx2>=2,<3", "pytest>=8.3,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

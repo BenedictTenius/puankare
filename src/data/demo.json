@@ -1,0 +1,719 @@
+{
+  "company": "Лаборатория Парус",
+  "operator": "Саша Волкова",
+  "timezone": "Europe/Moscow",
+  "accounts": [
+    {
+      "code": "1041",
+      "name": "Атлас Бюро",
+      "segment": "Бюро",
+      "created_at": "2026-10-14T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1041",
+        "analytics": "WS-1041",
+        "ledger": "ORG-1041"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1041",
+          "name": "Вера Савина",
+          "position": "Руководитель проектов",
+          "email": "team.1041@example.test",
+          "is_primary": true
+        },
+        {
+          "external_id": "U-1041",
+          "name": "Фёдор Рощин",
+          "position": "Аналитик",
+          "email": "analyst.1041@example.test",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "code": "1042",
+      "name": "Бюро Ветер",
+      "segment": "Бюро",
+      "created_at": "2026-10-16T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1042",
+        "analytics": "WS-1042",
+        "ledger": "ORG-1042"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1042",
+          "name": "Олег Миронов",
+          "position": "Операционный директор",
+          "email": "team.1042@example.test",
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "code": "1043",
+      "name": "Группа Орбита",
+      "segment": "Команда",
+      "created_at": "2026-10-18T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1043",
+        "analytics": "WS-1043",
+        "ledger": "ORG-1043"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1043",
+          "name": "Полина Крылова",
+          "position": "Директор по развитию",
+          "email": "team.1043@example.test",
+          "is_primary": true
+        },
+        {
+          "external_id": "U-1043",
+          "name": "Ева Васина",
+          "position": "Аналитик",
+          "email": "analyst.1043@example.test",
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "code": "1044",
+      "name": "Дом Линии",
+      "segment": "Студия",
+      "created_at": "2026-10-20T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1044",
+        "analytics": "WS-1044",
+        "ledger": "ORG-1044"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1044",
+          "name": "Яна Рябова",
+          "position": "Продюсер",
+          "email": "team.1044@example.test",
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "code": "1045",
+      "name": "Кедровый цех",
+      "segment": "Мастерская",
+      "created_at": "2026-10-22T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1045",
+        "analytics": "WS-1045",
+        "ledger": "ORG-1045"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1045",
+          "name": "Марк Зорин",
+          "position": "Руководитель",
+          "email": "team.1045@example.test",
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "code": "1046",
+      "name": "Лаборатория Точка",
+      "segment": "Команда",
+      "created_at": "2026-10-24T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1046",
+        "analytics": "WS-1046",
+        "ledger": "ORG-1046"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1046",
+          "name": "Алиса Белова",
+          "position": "Руководитель продукта",
+          "email": "team.1046@example.test",
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "code": "1047",
+      "name": "Мастерская Нота",
+      "segment": "Мастерская",
+      "created_at": "2026-10-26T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1047",
+        "analytics": "WS-1047",
+        "ledger": "ORG-1047"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1047",
+          "name": "Лев Ильин",
+          "position": "Партнёр",
+          "email": "team.1047@example.test",
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "code": "1048",
+      "name": "Объединение Грань",
+      "segment": "Команда",
+      "created_at": "2026-10-28T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1048",
+        "analytics": "WS-1048",
+        "ledger": "ORG-1048"
+      },
+      "contacts": []
+    },
+    {
+      "code": "1049",
+      "name": "Пятый этаж",
+      "segment": "Бюро",
+      "created_at": "2026-10-30T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1049",
+        "analytics": "WS-1049",
+        "ledger": "ORG-1049"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1049",
+          "name": "Анна Ветрова",
+          "position": "Управляющий партнёр",
+          "email": "team.1049@example.test",
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "code": "1050",
+      "name": "Студия Берег",
+      "segment": "Студия",
+      "created_at": "2026-11-01T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1050",
+        "analytics": "WS-1050",
+        "ledger": "ORG-1050"
+      },
+      "contacts": [
+        {
+          "external_id": "P-1050",
+          "name": "Ирина Носова",
+          "position": "Продюсер",
+          "email": "team.1050@example.test",
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "code": "1051",
+      "name": "Фабрика Знак",
+      "segment": "Мастерская",
+      "created_at": "2026-11-03T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1051",
+        "analytics": "WS-1051",
+        "ledger": "ORG-1051"
+      },
+      "contacts": []
+    },
+    {
+      "code": "1052",
+      "name": "Штрих",
+      "segment": "Студия",
+      "created_at": "2026-11-05T10:00:00+03:00",
+      "references": {
+        "crm": "CRM-1052",
+        "analytics": "WS-1052",
+        "ledger": "ORG-1052"
+      },
+      "contacts": []
+    }
+  ],
+  "events": [
+    {
+      "source": "analytics",
+      "account_ref": "WS-1041",
+      "external_id": "EV-0001",
+      "category": "usage",
+      "event_type": "export.completed",
+      "title": "Экспорт завершён",
+      "description": "Команда выгрузила отчёт проекта.",
+      "occurred_at": "2026-12-05T11:42:00+03:00",
+      "payload": {
+        "feature": "export",
+        "result": "completed",
+        "duration_ms": 840
+      }
+    },
+    {
+      "source": "ledger",
+      "account_ref": "ORG-1042",
+      "external_id": "EV-0002",
+      "category": "billing",
+      "event_type": "order.paid",
+      "title": "Получена оплата",
+      "description": "Оплачен месяц командного доступа.",
+      "occurred_at": "2026-12-05T11:05:00+03:00",
+      "payload": {
+        "amount_minor": 240000,
+        "currency": "RUB",
+        "status": "paid",
+        "order_ref": "D-02-05"
+      }
+    },
+    {
+      "source": "crm",
+      "account_ref": "CRM-1043",
+      "external_id": "EV-0003",
+      "category": "crm",
+      "event_type": "contact.updated",
+      "title": "Обновлён контакт",
+      "description": "В CRM обновлена карточка ответственного сотрудника.",
+      "occurred_at": "2026-12-05T10:38:00+03:00",
+      "payload": {
+        "field": "position"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1044",
+      "external_id": "EV-0004",
+      "category": "usage",
+      "event_type": "editor.saved",
+      "title": "Сохранён проект",
+      "description": "Команда сохранила изменения в редакторе.",
+      "occurred_at": "2026-12-05T09:50:00+03:00",
+      "payload": {
+        "feature": "editor",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1045",
+      "external_id": "EV-0005",
+      "category": "usage",
+      "event_type": "report.opened",
+      "title": "Открыт отчёт",
+      "description": "Сотрудник открыл сохранённый отчёт.",
+      "occurred_at": "2026-12-05T09:18:00+03:00",
+      "payload": {
+        "feature": "reports",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1041",
+      "external_id": "EV-0006",
+      "category": "usage",
+      "event_type": "member.invited",
+      "title": "Приглашён участник",
+      "description": "В рабочее пространство добавлен сотрудник.",
+      "occurred_at": "2026-12-04T17:36:00+03:00",
+      "payload": {
+        "feature": "members",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1046",
+      "external_id": "EV-0007",
+      "category": "usage",
+      "event_type": "report.opened",
+      "title": "Открыт отчёт",
+      "description": "Сотрудник открыл сохранённый отчёт.",
+      "occurred_at": "2026-12-04T15:25:00+03:00",
+      "payload": {
+        "feature": "reports",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1049",
+      "external_id": "EV-0008",
+      "category": "usage",
+      "event_type": "export.completed",
+      "title": "Экспорт завершён",
+      "description": "Команда выгрузила отчёт проекта.",
+      "occurred_at": "2026-12-04T14:06:00+03:00",
+      "payload": {
+        "feature": "export",
+        "result": "completed",
+        "duration_ms": 840
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1043",
+      "external_id": "EV-0009",
+      "category": "usage",
+      "event_type": "editor.saved",
+      "title": "Сохранён проект",
+      "description": "Команда сохранила изменения в редакторе.",
+      "occurred_at": "2026-12-04T13:42:00+03:00",
+      "payload": {
+        "feature": "editor",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1042",
+      "external_id": "EV-0010",
+      "category": "usage",
+      "event_type": "report.opened",
+      "title": "Открыт отчёт",
+      "description": "Сотрудник открыл сохранённый отчёт.",
+      "occurred_at": "2026-12-04T10:12:00+03:00",
+      "payload": {
+        "feature": "reports",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "ledger",
+      "account_ref": "ORG-1047",
+      "external_id": "EV-0011",
+      "category": "billing",
+      "event_type": "order.paid",
+      "title": "Получена оплата",
+      "description": "Оплачен месяц командного доступа.",
+      "occurred_at": "2026-12-04T09:10:00+03:00",
+      "payload": {
+        "amount_minor": 240000,
+        "currency": "RUB",
+        "status": "paid",
+        "order_ref": "D-07-04"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1050",
+      "external_id": "EV-0012",
+      "category": "usage",
+      "event_type": "editor.saved",
+      "title": "Сохранён проект",
+      "description": "Команда сохранила изменения в редакторе.",
+      "occurred_at": "2026-12-03T16:50:00+03:00",
+      "payload": {
+        "feature": "editor",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1044",
+      "external_id": "EV-0013",
+      "category": "usage",
+      "event_type": "export.completed",
+      "title": "Экспорт завершён",
+      "description": "Команда выгрузила отчёт проекта.",
+      "occurred_at": "2026-12-03T14:20:00+03:00",
+      "payload": {
+        "feature": "export",
+        "result": "completed",
+        "duration_ms": 840
+      }
+    },
+    {
+      "source": "crm",
+      "account_ref": "CRM-1046",
+      "external_id": "EV-0014",
+      "category": "crm",
+      "event_type": "contact.updated",
+      "title": "Обновлён контакт",
+      "description": "В CRM обновлена карточка ответственного сотрудника.",
+      "occurred_at": "2026-12-03T10:25:00+03:00",
+      "payload": {
+        "field": "position"
+      }
+    },
+    {
+      "source": "ledger",
+      "account_ref": "ORG-1041",
+      "external_id": "EV-0015",
+      "category": "billing",
+      "event_type": "order.paid",
+      "title": "Получена оплата",
+      "description": "Оплачен месяц командного доступа.",
+      "occurred_at": "2026-12-02T18:12:00+03:00",
+      "payload": {
+        "amount_minor": 240000,
+        "currency": "RUB",
+        "status": "paid",
+        "order_ref": "D-01-02"
+      },
+      "received_after_seconds": 172800
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1042",
+      "external_id": "EV-0016",
+      "category": "usage",
+      "event_type": "export.completed",
+      "title": "Экспорт завершён",
+      "description": "Команда выгрузила отчёт проекта.",
+      "occurred_at": "2026-12-02T15:09:00+03:00",
+      "payload": {
+        "feature": "export",
+        "result": "completed",
+        "duration_ms": 840
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1043",
+      "external_id": "EV-0017",
+      "category": "usage",
+      "event_type": "export.interrupted",
+      "title": "Экспорт прерван",
+      "description": "Операция завершилась до формирования файла.",
+      "occurred_at": "2026-12-02T12:23:00+03:00",
+      "payload": {
+        "feature": "export",
+        "result": "interrupted"
+      }
+    },
+    {
+      "source": "crm",
+      "account_ref": "CRM-1048",
+      "external_id": "EV-0018",
+      "category": "crm",
+      "event_type": "account.created",
+      "title": "Добавлен аккаунт",
+      "description": "В CRM появилась карточка клиента.",
+      "occurred_at": "2026-12-02T10:14:00+03:00",
+      "payload": {
+        "object": "account"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1047",
+      "external_id": "EV-0019",
+      "category": "usage",
+      "event_type": "editor.saved",
+      "title": "Сохранён проект",
+      "description": "Команда сохранила изменения в редакторе.",
+      "occurred_at": "2026-12-01T16:42:00+03:00",
+      "payload": {
+        "feature": "editor",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1041",
+      "external_id": "EV-0020",
+      "category": "usage",
+      "event_type": "report.opened",
+      "title": "Открыт отчёт",
+      "description": "Сотрудник открыл сохранённый отчёт.",
+      "occurred_at": "2026-12-01T14:35:00+03:00",
+      "payload": {
+        "feature": "reports",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "ledger",
+      "account_ref": "ORG-1044",
+      "external_id": "EV-0021",
+      "category": "billing",
+      "event_type": "order.paid",
+      "title": "Получена оплата",
+      "description": "Оплачен месяц командного доступа.",
+      "occurred_at": "2026-12-01T12:00:00+03:00",
+      "payload": {
+        "amount_minor": 240000,
+        "currency": "RUB",
+        "status": "paid",
+        "order_ref": "D-04-01"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1043",
+      "external_id": "EV-0022",
+      "category": "usage",
+      "event_type": "export.completed",
+      "title": "Экспорт завершён",
+      "description": "Команда выгрузила отчёт проекта.",
+      "occurred_at": "2026-12-01T12:00:00+03:00",
+      "payload": {
+        "feature": "export",
+        "result": "completed",
+        "duration_ms": 840
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1046",
+      "external_id": "EV-0023",
+      "category": "usage",
+      "event_type": "member.invited",
+      "title": "Приглашён участник",
+      "description": "В рабочее пространство добавлен сотрудник.",
+      "occurred_at": "2026-12-01T09:18:00+03:00",
+      "payload": {
+        "feature": "members",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "ledger",
+      "account_ref": "ORG-1050",
+      "external_id": "EV-0024",
+      "category": "billing",
+      "event_type": "refund.succeeded",
+      "title": "Оформлен возврат",
+      "description": "Возвращена стоимость дополнительного места.",
+      "occurred_at": "2026-11-30T17:34:00+03:00",
+      "payload": {
+        "amount_minor": 40000,
+        "currency": "RUB",
+        "status": "succeeded",
+        "order_ref": "D-10-16"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1045",
+      "external_id": "EV-0025",
+      "category": "usage",
+      "event_type": "editor.saved",
+      "title": "Сохранён проект",
+      "description": "Команда сохранила изменения в редакторе.",
+      "occurred_at": "2026-11-30T09:16:00+03:00",
+      "payload": {
+        "feature": "editor",
+        "result": "completed"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1041",
+      "external_id": "EV-0026",
+      "category": "usage",
+      "event_type": "export.interrupted",
+      "title": "Экспорт прерван",
+      "description": "Операция завершилась до формирования файла.",
+      "occurred_at": "2026-11-29T16:31:00+03:00",
+      "payload": {
+        "feature": "export",
+        "result": "interrupted"
+      }
+    },
+    {
+      "source": "crm",
+      "account_ref": "CRM-1042",
+      "external_id": "EV-0027",
+      "category": "crm",
+      "event_type": "account.created",
+      "title": "Добавлен аккаунт",
+      "description": "В CRM появилась карточка клиента.",
+      "occurred_at": "2026-11-29T11:00:00+03:00",
+      "payload": {
+        "object": "account"
+      }
+    },
+    {
+      "source": "analytics",
+      "account_ref": "WS-1041",
+      "external_id": "EV-0028",
+      "category": "usage",
+      "event_type": "export.completed",
+      "title": "Экспорт завершён",
+      "description": "Команда выгрузила отчёт проекта.",
+      "occurred_at": "2026-11-26T15:15:00+03:00",
+      "payload": {
+        "feature": "export",
+        "result": "completed",
+        "duration_ms": 840
+      }
+    },
+    {
+      "source": "crm",
+      "account_ref": "CRM-1041",
+      "external_id": "EV-0029",
+      "category": "crm",
+      "event_type": "contact.updated",
+      "title": "Обновлён контакт",
+      "description": "В CRM обновлена карточка ответственного сотрудника.",
+      "occurred_at": "2026-11-24T14:10:00+03:00",
+      "payload": {
+        "field": "position"
+      }
+    },
+    {
+      "source": "ledger",
+      "account_ref": "ORG-1049",
+      "external_id": "EV-0030",
+      "category": "billing",
+      "event_type": "order.paid",
+      "title": "Получена оплата",
+      "description": "Оплачен месяц командного доступа.",
+      "occurred_at": "2026-11-20T10:00:00+03:00",
+      "payload": {
+        "amount_minor": 240000,
+        "currency": "RUB",
+        "status": "paid",
+        "order_ref": "D-09-20"
+      }
+    },
+    {
+      "source": "crm",
+      "account_ref": "CRM-1041",
+      "external_id": "EV-0031",
+      "category": "crm",
+      "event_type": "account.created",
+      "title": "Добавлен аккаунт",
+      "description": "В CRM появилась карточка клиента.",
+      "occurred_at": "2026-11-17T11:24:00+03:00",
+      "payload": {
+        "object": "account"
+      }
+    },
+    {
+      "source": "ledger",
+      "account_ref": "ORG-1050",
+      "external_id": "EV-0032",
+      "category": "billing",
+      "event_type": "order.paid",
+      "title": "Получена оплата",
+      "description": "Оплачен месяц командного доступа.",
+      "occurred_at": "2026-11-16T14:20:00+03:00",
+      "payload": {
+        "amount_minor": 240000,
+        "currency": "RUB",
+        "status": "paid",
+        "order_ref": "D-10-16"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source": "ledger",
+      "label": "Учёт заказов",
+      "kind": "billing"
+    },
+    {
+      "source": "crm",
+      "label": "Клиентская база",
+      "kind": "crm"
+    },
+    {
+      "source": "analytics",
+      "label": "Продуктовая аналитика",
+      "kind": "usage"
+    }
+  ]
+}
